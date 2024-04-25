@@ -47,3 +47,14 @@ This page describes what are the guidelines for writing the documentation.
 
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
+
+# Visuals Whitelist
+The following list shows the allowed visuals:
+- Tables
+- Task Lists
+- Emojis
+- Images
+- Screenshots
+- Diagrams
+- Schemes
+- Videos
