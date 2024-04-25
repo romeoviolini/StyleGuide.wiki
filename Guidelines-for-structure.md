@@ -34,10 +34,13 @@ Use quotation when:
 - You present a precise definition.
 - You look in depth at a specific claim.
 - You want to discuss the author's choices.
-
 ## Example
 A famous quote from Nikola Tesla:
 > If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.
+
+# Emphasis
+- Use _italic_ to emphasize something.
+- Use **bold** to highlight something.
 
 # Alerts
 - Use alerts only when crucial for user success.
