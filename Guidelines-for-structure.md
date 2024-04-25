@@ -29,6 +29,16 @@ This page describes what are the guidelines for writing the documentation.
 <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
+# Quotation
+Use quotation when:
+- You present a precise definition.
+- You look in depth at a specific claim.
+- You want to discuss the author's choices.
+
+## Example
+A famous quote from Nikola Tesla:
+> If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.
+
 # Alerts
 - Use alerts only when crucial for user success.
 - Limit alerts to maximum two per article to not overload the user.
