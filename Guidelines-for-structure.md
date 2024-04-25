@@ -61,7 +61,7 @@ A famous quote from Nikola Tesla:
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
 
-# Visuals Whitelist
+# Visuals whitelist
 The following list shows the allowed visuals:
 - Tables
 - Task Lists
