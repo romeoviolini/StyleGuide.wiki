@@ -1,8 +1,10 @@
 This page describes what are the guidelines for writing the documentation.
+
 # Headings
 - Use capitalisation for headings.
 - Three levels of headings are allowed.
 - Use a sub-level of heading only if you have at least two sub-topics.
+
 ## Example
 # This is a heading 1
 ## This is a heading 2
@@ -13,6 +15,8 @@ This page describes what are the guidelines for writing the documentation.
 - Use numbered lists if the oder of the options matter.
 - The structure of the options in a list should be consistent.
 - Add a full stop at the end of an option only if the option is a sentence.
+- Do not use lists if a list contains one single option.
+
 ## Example
 ### Unordered list
 - Option 1
@@ -24,7 +28,8 @@ This page describes what are the guidelines for writing the documentation.
 1. This is the instruction 3.
 
 # Paragraphs
-- Separate each paragraph with an empty one.
+Separate each paragraph with an empty one.
+
 ## Example
 <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
@@ -34,6 +39,7 @@ Use quotation when:
 - You present a precise definition.
 - You look in depth at a specific claim.
 - You want to discuss the author's choices.
+
 ## Example
 A famous quote from Nikola Tesla:
 > If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.
