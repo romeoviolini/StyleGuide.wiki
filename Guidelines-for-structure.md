@@ -11,15 +11,17 @@ This page describes what are the guidelines for writing the documentation.
 # Lists
 - Use unordered lists if the oder of the options does not matter.
 - Use numbered lists if the oder of the options matter.
+- The structure of the options in a list should be consistent.
+- Add a full stop at the end of an option only if the option is a sentence.
 ## Example
 ### Unordered list
 - Option 1
 - Option 2
 - Option 3
 ### Numbered list
-1. Option 1
-1. Option 2
-1. Option 3
+1. This is the instruction 1.
+1. This is the instruction 2.
+1. This is the instruction 3.
 
 # Paragraphs
 - Separate each paragraph with an empty one.
