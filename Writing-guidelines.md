@@ -3,7 +3,9 @@ This page describes the guidelines for structuring the documentation.
 ## Contents
 [Concision](#Concision) <br>
 [Simplicity](#Simplicity) <br>
-[Positive formulations](#Positive-formulations) 
+[Positive formulation](#Positive-formulation) <br>
+[Active voice](#Active-voice) <br>
+[Chronological Sequence](#Chronological-sequence)
 
 <br>
 
@@ -29,7 +31,7 @@ This page describes the guidelines for structuring the documentation.
 
 <br>
 
-# Positive formulations
+# Positive formulation
 Prefer positive formulations.
 
 |Hint|Example|
@@ -39,4 +41,25 @@ Prefer positive formulations.
 
 <br>
 
+# Active voice
+- Always describe who does what.
+- Prefer active voice when possible.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|MISSING|
+|:x:|MISSING|
+
+<br>
+
+# Chronological sequence
+- Always write instructions in chronological sequence.
+- Use numbered lists when possibile.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|Enter the address, then choose Next.|
+|:x:|Choose Next after entering the address.|
+
+<br>
 
