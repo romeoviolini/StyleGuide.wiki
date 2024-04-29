@@ -3,4 +3,5 @@ This style guide provides guidelines for writing clear and consistent documentat
 
 # Contents
 [[Structure guidelines|Structure guidelines]]
+
 [[Writing guidelines|Writing guidelines]]
