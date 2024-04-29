@@ -1,4 +1,4 @@
-This page describes what are the guidelines for writing the documentation.
+This page describes the guidelines for structuring the documentation.
 
 <br>
 
