@@ -52,8 +52,8 @@ Prefer positive formulations.
 
 |Hint|Example|
 |--------|--------|
-|:white_check_mark:|MISSING|
-|:x:|MISSING|
+|:white_check_mark:|The system saves the document automatically.|
+|:x:|The document is saved automatically by the system.|
 
 <br>
 
@@ -113,5 +113,5 @@ when you must use an abbreviation, spell out the first occurrence and place the 
 
 |Hint|Example|
 |--------|--------|
-|:white_check_mark:|MISSING|
-|:x:|MISSING|
+|:white_check_mark:|At first mention, use National Aeronautics and Space Administration (NASA) and subsequently, NASA can be used alone.|
+|:x:|NASA should be used on first mention without explaining that it stands for National Aeronautics and Space Administration.|
