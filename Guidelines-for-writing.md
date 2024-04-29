@@ -1,0 +1,1 @@
+This page describes what are the guidelines for writing the documentation.
