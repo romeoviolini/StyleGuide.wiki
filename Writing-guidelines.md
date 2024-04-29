@@ -5,7 +5,12 @@ This page describes the guidelines for structuring the documentation.
 [Simplicity](#Simplicity) <br>
 [Positive formulation](#Positive-formulation) <br>
 [Active voice](#Active-voice) <br>
-[Chronological Sequence](#Chronological-sequence)
+[Chronological Sequence](#Chronological-sequence) <br>
+['What' before 'How'](#What-before-How) <br>
+[Present simple tense](#Present-simple-tense) <br>
+[Jargon, slang, colloquialisms](#Jargon-slang-colloquialisms) <br>
+[Conditional sentence](#Conditional-sentence) <br>
+[Abbreviation](#Abbreviation)
 
 <br>
 
@@ -63,3 +68,50 @@ Prefer positive formulations.
 
 <br>
 
+# 'What' before 'How'
+To ensure that users understand the consequences of an action before they perform the action.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|To permanently remove the text, choose Delete.|
+|:x:|Choose Delete to remove the text permanently.|
+
+<br>
+
+# Present simple tense
+When possible, prefer present simple tense.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|The account assignment category determines how the system assigns accounts.|
+|:x:|The account assignment category will determine how the system assigns accounts.|
+
+<br>
+
+# Jargon, slang, colloquialisms
+Do **not** use jargon, slang, colloquialisms.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|When your request cannot be processed immediately, a message appears.|
+|:x:|When the system is bogged down, you get a message.|
+
+<br>
+
+# Conditional sentence
+In conditional sentences, place the condition before the statement.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|If you want to proceed, choose Next.|
+|:x:|Choose Next if you want to proceed.|
+
+<br>
+
+# Abbreviation
+when you must use an abbreviation, spell out the first occurrence and place the abbreviation in parentheses directly after it.
+
+|Hint|Example|
+|--------|--------|
+|:white_check_mark:|MISSING|
+|:x:|MISSING|
