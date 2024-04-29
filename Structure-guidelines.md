@@ -1,4 +1,12 @@
 This page describes the guidelines for structuring the documentation.
+## Contents
+[Headings](#Heading) <br>
+[Lists](#Lists) <br>
+[Paragraphs](#Paragraphs) <br>
+[Quotation](#Quotation) <br>
+[Emphasis](#Emphasis) <br>
+[Alerts](#Alerts) <br>
+[Visuals whitelist](#Visuals-whitelist)
 
 <br>
 
