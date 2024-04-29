@@ -1,5 +1,7 @@
 This page describes what are the guidelines for writing the documentation.
 
+<br>
+
 # Headings
 - Use capitalisation for headings.
 - Three levels of headings are allowed.
@@ -9,6 +11,8 @@ This page describes what are the guidelines for writing the documentation.
 # This is a heading 1
 ## This is a heading 2
 ### This is a heading 3
+
+<br>
 
 # Lists
 - Use unordered lists if the oder of the options does not matter.
@@ -27,12 +31,16 @@ This page describes what are the guidelines for writing the documentation.
 1. This is the instruction 2.
 1. This is the instruction 3.
 
+<br>
+
 # Paragraphs
 Separate each paragraph with an empty one.
 
 ## Example
 <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
 <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+<br>
 
 # Quotation
 Use quotation when:
@@ -44,9 +52,13 @@ Use quotation when:
 A famous quote from Nikola Tesla:
 > If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.
 
+<br>
+
 # Emphasis
 - Use _italic_ to emphasize something.
 - Use **bold** to highlight something.
+
+<br>
 
 # Alerts
 - Use alerts only when crucial for user success.
@@ -66,6 +78,8 @@ A famous quote from Nikola Tesla:
 
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
+
+<br>
 
 # Visuals whitelist
 The following list shows the allowed visuals:
