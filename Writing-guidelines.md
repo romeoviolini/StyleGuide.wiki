@@ -27,6 +27,8 @@ This page describes the guidelines for structuring the documentation.
 |:white_check_mark:|Change your password to something only you know. To change your password, follow the instructions on the logon screen.|
 |:x:|It is vital for security reasons to choose a password that only you know; if you do not know how to change your password, follow the steps in the instruction on the logon screen.|
 
+<br>
+
 # Positive formulations
 Prefer positive formulations.
 
